@@ -1,0 +1,7 @@
+{
+  "name": "APA 7 Insight - Analizador Académico",
+  "description": "Herramienta avanzada para el análisis de trabajos de investigación basada en normas APA 7ma edición, validación de referencias y concordancia temática.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
